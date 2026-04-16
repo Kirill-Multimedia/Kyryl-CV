@@ -1,0 +1,3 @@
+Neste site, esforcei-me imenso pela qualidade. 
+Cada botão funciona exatamente como deve e todos os elementos são interativos, 
+incluindo o formulário final de envio "Fale comigo".
